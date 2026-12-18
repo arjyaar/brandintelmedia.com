@@ -52,3 +52,25 @@
 /* Legibility at presentation and phone sizes */
 .lv-kicker,.lv-small{font-size:10px}.lv-example,.lv-step>span:last-child,.lv-tone,.lv-legend,.lv-count small{font-size:10px}.lv-meta{font-size:11px}.lv-mention p,.lv-action-copy p{font-size:13px}.listening-visual figcaption{font-size:11px}
 @media(max-width:380px){.lv-header{gap:7px}.lv-header h2{font-size:24px}.lv-kicker{font-size:9px}.lv-insight{gap:10px}.lv-count{padding-left:9px}.lv-legend{font-size:10px}.lv-mention p,.lv-action-copy p{font-size:12px}}
+
+/* Authentic founder freelance feedback */
+.testimonial-head{margin-bottom:30px}
+.testimonial-scoreboard{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:25px;border-block:1px solid var(--line);padding:20px 0}
+.score-primary,.score-gig{display:flex;align-items:center;gap:15px;min-width:0}
+.score-number{font-size:54px;font-weight:800;letter-spacing:-.07em;line-height:1;color:var(--cyan);white-space:nowrap}
+.score-number>span,.score-gig strong>span{color:var(--muted);font-size:17px;letter-spacing:0;font-weight:600}
+.score-primary b,.score-gig b{display:block;color:var(--white);font-size:13px}.score-primary small,.score-gig small{display:block;color:var(--muted);font-size:11px}
+.score-gig{border-left:1px solid var(--line);padding-left:25px}
+.score-gig strong{color:var(--white);font-size:38px;letter-spacing:-.06em;line-height:1;white-space:nowrap}
+.review-stars{color:var(--teal);font-size:15px;letter-spacing:2px;white-space:nowrap}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:23px}
+.testimonial-card{display:flex;flex-direction:column;min-width:0;position:relative;padding:25px;background:linear-gradient(145deg,#0c2031,#091725);border:1px solid #30485f;border-top:2px solid var(--cyan)}
+.testimonial-top{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:space-between}
+.testimonial-top>span:last-child{font-size:9px;letter-spacing:.07em;color:#a8bfd0;font-weight:750}
+.testimonial-card blockquote{font:400 clamp(23px,2.4vw,31px)/1.25 var(--serif);letter-spacing:-.015em;margin:24px 0 25px;color:var(--white);flex:1}
+.testimonial-attribution{display:flex;align-items:center;gap:11px;padding-top:15px;border-top:1px solid var(--line)}
+.review-initial{flex:none;display:grid;place-items:center;border:1px solid #34667b;color:var(--cyan);width:36px;height:36px;border-radius:50%;font-weight:800;background:#123046}
+.testimonial-attribution b,.testimonial-attribution small{display:block;overflow-wrap:anywhere}.testimonial-attribution b{font-size:12px}.testimonial-attribution small{color:var(--muted);font-size:11px}
+.testimonial-foot{display:flex;justify-content:space-between;align-items:baseline;gap:20px}.testimonial-foot .textlink{white-space:nowrap}
+@media(max-width:1000px){.testimonial-scoreboard{grid-template-columns:1fr 1fr}.testimonial-scoreboard .button{grid-column:1/-1;justify-self:start}.testimonial-card{padding:18px}}
+@media(max-width:760px){.testimonial-scoreboard{grid-template-columns:1fr;gap:15px}.score-gig{border-left:0;border-top:1px solid var(--line);padding:15px 0 0}.score-number{font-size:48px}.testimonial-grid{grid-template-columns:1fr}.testimonial-card blockquote{font-size:27px;margin:18px 0 20px}.testimonial-foot{flex-direction:column;gap:9px}.testimonial-foot .fine{margin-bottom:0}}
