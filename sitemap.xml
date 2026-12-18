@@ -1,81 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://brandintelmedia.com/</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/#services</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/#pricing</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/#contact</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/blog</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/blog/what-is-social-listening.html</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/blog/how-ai-is-changing-social-listening.html</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/blog/how-to-monitor-brand-mentions.html</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/blog/sentiment-analysis-explained.html</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/blog/social-listening-for-influencers.html</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://brandintelmedia.com/blog/brand-reputation-crisis-detection.html</loc>
-    <lastmod>2026-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
+  <url><loc>https://brandintelmedia.com/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://brandintelmedia.com/blog/</loc></url>
+  <url><loc>https://brandintelmedia.com/blog/brand-reputation-crisis-detection.html</loc></url>
+  <url><loc>https://brandintelmedia.com/blog/how-ai-is-changing-social-listening.html</loc></url>
+  <url><loc>https://brandintelmedia.com/blog/how-to-monitor-brand-mentions.html</loc></url>
+  <url><loc>https://brandintelmedia.com/blog/sentiment-analysis-explained.html</loc></url>
+  <url><loc>https://brandintelmedia.com/blog/social-listening-for-influencers.html</loc></url>
+  <url><loc>https://brandintelmedia.com/blog/what-is-social-listening.html</loc></url>
+  <url><loc>https://brandintelmedia.com/reports/social-listening-report.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://brandintelmedia.com/services/social-listening.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://brandintelmedia.com/services/reputation-monitoring.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://brandintelmedia.com/services/competitor-intelligence.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://brandintelmedia.com/services/white-label-social-listening.html</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>
