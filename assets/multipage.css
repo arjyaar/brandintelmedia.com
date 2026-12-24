@@ -1,0 +1,138 @@
+/* Shared, scoped navigation for every page, including the older article and report styles. */
+.bim-header{--bim-ink:#f5f9fc;--bim-muted:#c8dff0;--bim-bg:#060d18;--bim-cyan:#00c8ff;position:sticky;inset:0 0 auto;z-index:100;background:#060d18;color:#f5f9fc;border-bottom:1px solid #263b50;padding:0;display:block;box-sizing:border-box;font-family:Manrope,Arial,sans-serif;line-height:1.35}
+.bim-nav-shell{max-width:1450px;width:calc(100% - 64px);margin:0 auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.bim-logo{display:inline-flex;align-items:center;gap:10px;color:#f5f9fc!important;font:800 21px/1.08 Manrope,Arial,sans-serif;letter-spacing:-.7px;text-decoration:none!important;white-space:nowrap;flex-shrink:0}
+.bim-logo small{display:block;font:700 8px/1.1 Manrope,Arial,sans-serif;letter-spacing:4px;color:#9cb1c3;margin-top:5px}
+.bim-accent{color:#00c8ff}
+.bim-mark{width:30px;height:31px;display:flex;align-items:center;gap:3px;transform:skewY(-17deg)}
+.bim-mark i{display:block;background:#00c8ff;width:7px;height:14px}
+.bim-mark i:nth-child(2){height:22px}
+.bim-mark i:nth-child(3){height:31px;background:#00ffc8}
+.bim-header .bim-nav{position:static;inset:auto;background:none;border:0;box-shadow:none;width:auto;padding:0;margin:0;display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,1.6vw,25px);flex-wrap:nowrap;color:#c8dff0;font:650 12px/1.4 Manrope,Arial,sans-serif;backdrop-filter:none}
+.bim-nav a{color:#c8dff0!important;text-decoration:none!important;white-space:nowrap;position:relative;padding:12px 0}
+.bim-nav a:hover,.bim-nav a[aria-current=page]{color:#00c8ff!important}
+.bim-nav a[aria-current=page]:not(.bim-contact)::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;background:#00c8ff}
+.bim-nav a.bim-contact{border:1px solid #47768b;padding:10px 14px;color:#00c8ff!important}
+.bim-nav a.bim-contact:hover,.bim-nav a.bim-contact[aria-current=page]{background:#00c8ff;color:#060d18!important}
+.bim-toggle{display:none;border:1px solid #426070;background:transparent;color:#f5f9fc;padding:10px 14px;font:700 13px Manrope,Arial,sans-serif;cursor:pointer}
+.bim-toggle span{margin-left:8px}
+.bim-header a:focus-visible,.bim-toggle:focus-visible,.bim-footer a:focus-visible{outline:2px solid #00c8ff;outline-offset:4px}
+.bim-skip{position:fixed;top:8px;left:8px;z-index:1000;transform:translateY(-160%);padding:12px;color:#060d18;background:#00c8ff}
+.bim-skip:focus{transform:none}
+.bim-footer{display:block;margin:0;padding:0;border:0;border-top:1px solid #263b50;background:#060d18;color:#9cb1c3;font:12px/1.5 Manrope,Arial,sans-serif;text-align:left}
+.bim-footer-inner{max-width:1280px;width:calc(100% - 64px);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:22px 0;flex-wrap:wrap}
+.bim-footer .bim-logo{font-size:18px}
+.bim-footer-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.bim-footer-links a{color:#c8dff0;text-decoration:none}
+.bim-footer-links a:hover{color:#00c8ff}
+body:has(.home-screen){min-height:100vh;display:flex;flex-direction:column}
+.home-screen{flex:1;display:flex;align-items:center}
+.home-screen .hero{min-height:clamp(570px,calc(100svh - 154px),790px);padding-block:48px 54px;max-width:1280px}
+.page-section{padding-block:72px 84px;min-height:unset}
+.page-section h1{font-size:clamp(43px,6.2vw,82px);line-height:1.04;letter-spacing:-.05em;font-weight:500;margin:0}
+.page-section h1 em{color:#00c8ff;font-family:Newsreader,Georgia,serif;font-weight:400}
+.page-section .section-head{margin-bottom:38px}
+.page-section .services article{grid-template-columns:78px minmax(0,1fr) 144px}
+.service-explore{color:#00c8ff;font-weight:750;text-align:right;font-size:13px;padding:12px 0;white-space:nowrap}
+.service-explore:hover{text-decoration:underline}
+.page-section.report-section{padding-block:0}
+.page-section.report-section .section{border-bottom:0;padding-block:72px 84px}
+.page-cta{display:flex;gap:30px;align-items:center;justify-content:space-between;padding-block:42px}
+.page-cta h2{font-size:clamp(29px,3.6vw,43px);margin:0 0 8px}
+.page-cta p{color:var(--muted);max-width:680px}
+.page-cta .button{flex-shrink:0}
+.about-founder{display:grid;grid-template-columns:1fr 1fr;border:1px solid #263b50;background:#0a1628}
+.about-founder>div{padding:30px}
+.about-founder>div+div{border-left:1px solid #263b50}
+.about-founder h2{font-size:clamp(29px,4vw,46px);margin:0 0 12px}
+.about-founder h3{font-size:24px;margin:0 0 12px}
+.about-founder p{color:var(--text);max-width:560px}
+.partnership-detail{margin-top:42px;padding-top:30px;border-top:1px solid #263b50}
+.partnership-detail>h2{font-size:35px;margin-bottom:22px}
+.bim-report-toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 5%;background:#dbe8ec;color:#10263a;flex-wrap:wrap;font:600 13px/1.4 Arial,sans-serif}
+.bim-report-toolbar>div{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.bim-report-toolbar a{color:#15374b}
+.bim-report-toolbar button{background:#087f84;border:0;color:#fff;padding:10px 14px;border-radius:4px;font-weight:700}
+#main>.article-hero{padding-top:55px}
+@media(max-width:1160px){
+ .bim-nav-shell{min-height:70px;width:calc(100% - 40px)}
+ .bim-toggle{display:block}
+ .bim-header .bim-nav{display:none;position:absolute;inset:100% 0 auto;background:#091624;border-bottom:1px solid #263b50;padding:15px 20px 22px;max-height:calc(100dvh - 70px);overflow:auto;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 20px 40px #0006}
+ .bim-header .bim-nav.is-open{display:flex}
+ .bim-nav a{padding:14px 12px;border-bottom:1px solid #263b50;font-size:14px}
+ .bim-nav a[aria-current=page]:not(.bim-contact)::after{left:0;right:auto;top:10px;bottom:10px;height:auto;width:2px}
+ .bim-nav a.bim-contact{margin-top:8px}
+}
+@media(max-width:760px){
+ .bim-nav-shell,.bim-footer-inner{width:calc(100% - 36px)}
+ .bim-footer-inner{align-items:start;flex-direction:column;gap:16px}
+ .home-screen{display:block}
+ .home-screen .hero{min-height:0;padding-block:44px 38px}
+ .page-section{padding-block:46px 52px}
+ .page-section .section-head{margin-bottom:24px}
+ .page-section .services article{grid-template-columns:32px minmax(0,1fr);gap:9px}
+ .page-section .services article .service-explore{grid-column:2;text-align:left;padding:0}
+ .page-section.report-section .section{padding-block:48px 52px}
+ .page-cta{align-items:flex-start;flex-direction:column;gap:20px;padding-block:34px}
+ .about-founder{grid-template-columns:1fr}
+ .about-founder>div{padding:22px}
+ .about-founder>div+div{border-left:0;border-top:1px solid #263b50}
+}
+@media print{.bim-header,.bim-footer,.bim-report-toolbar,.bim-skip{display:none!important}}
+
+/* Conversion-focused refinement: a compact, evidence-led homepage. */
+.bim-header{background:rgba(6,13,24,.97);backdrop-filter:blur(16px)}
+.bim-nav a.bim-contact{background:#00c8ff;border-color:#00c8ff;color:#031420!important;font-weight:800;padding:12px 17px}
+.bim-nav a.bim-contact:hover{background:#00ffc8;border-color:#00ffc8}
+.home-screen{position:relative;isolation:isolate;background:radial-gradient(ellipse at 83% 40%,#0c2a3c 0%,transparent 52%),radial-gradient(ellipse at 12% 86%,#0a1b27 0%,transparent 46%)}
+.home-screen .hero{gap:clamp(28px,4.7vw,76px);grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.home-screen h1{font-size:clamp(53px,5.45vw,88px);line-height:1.06;letter-spacing:-.05em;text-wrap:balance}
+.home-screen .hero-description{font-size:clamp(16px,1.45vw,19px);line-height:1.75;max-width:560px}
+.home-screen .actions{gap:12px}
+.home-screen .button{border-radius:5px;min-height:54px;gap:16px}
+.home-screen .button.outline{background:#0b1b2b}
+.hero-trust{margin-top:33px;border-top:1px solid #263b50;padding-top:20px;max-width:540px}
+.proof-review{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;color:#c8dff0;font-size:13px;line-height:1.4}
+.proof-review:hover{color:#00c8ff}
+.proof-stars{color:#00ffc8;letter-spacing:2px;font-size:17px}
+.proof-review strong{color:#f5f9fc;font-size:16px}
+.proof-caption{font-size:11px;color:#9cb1c3;margin-top:10px;line-height:1.6}
+.hero-paths{display:flex;gap:20px;flex-wrap:wrap;margin-top:23px}
+.hero-paths a{font-weight:700;color:#c8dff0;font-size:12px;border-bottom:1px solid #345069;padding-bottom:4px}
+.hero-paths a span{color:#00c8ff;margin-left:5px}
+.hero-paths a:hover{color:#00c8ff}
+.home-screen .listening-visual{box-shadow:0 28px 70px #0005}
+.page-section .services{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:0}
+.page-section .services article{min-width:0;display:flex;flex-direction:column;align-items:stretch;padding:26px;border:1px solid #263b50;background:linear-gradient(145deg,#0e2034,#091423);gap:14px;transition:border-color .2s,background .2s}
+.page-section .services article:hover{border-color:#4e8499;background:linear-gradient(145deg,#102a40,#091423)}
+.page-section .services article:last-child{grid-column:1/-1}
+.page-section .services .num{width:42px;height:42px;display:grid;place-items:center;background:#122b3d;border:1px solid #31586a;padding:0;color:#00c8ff;font-size:12px;font-weight:800}
+.page-section .services h2{font-size:clamp(23px,2.6vw,34px);line-height:1.12;letter-spacing:-.035em}
+.page-section .services p.service-outcome{font-size:11px;color:#00ffc8;font-weight:700;letter-spacing:.025em;margin:0 0 8px}
+.page-section .services article>div{flex:1}
+.page-section .services .service-explore{align-self:flex-start;text-align:left;padding-top:12px;border-top:1px solid #263b50;width:100%}
+.contact-next{margin-top:32px;padding:22px 24px;border:1px solid #263b50;background:#0a1628;max-width:460px}
+.contact-next h2,.request-intro h2{font-family:Manrope,Arial,sans-serif;font-size:23px;letter-spacing:-.035em;line-height:1.2;margin:0 0 8px}
+.contact-next ol{margin:12px 0 0;padding-left:22px;color:#c8dff0;line-height:1.7}
+.contact-next li{padding:4px 0}
+.request-intro{margin-bottom:20px}
+.request-intro p{font-size:13px;color:#9cb1c3}
+.contact-grid #contact-form{box-shadow:0 20px 65px #0004}
+.page-cta{border-top:1px solid #263b50}
+body:has(>main):not(:has(.bim-report-toolbar)){min-height:100vh;display:flex;flex-direction:column}
+body:has(>main)>main{flex:1}
+@media(max-width:960px){
+ .home-screen .hero{grid-template-columns:1fr;max-width:740px}
+ .home-screen h1{font-size:clamp(46px,8.2vw,74px)}
+}
+@media(max-width:760px){
+ .home-screen .hero{padding-block:40px}
+ .home-screen .actions{gap:10px}
+ .home-screen .actions .button{flex:1 1 210px}
+ .home-screen h1{font-size:clamp(43px,9.7vw,68px)}
+ .page-section .services{grid-template-columns:1fr}
+ .page-section .services article{padding:20px}
+ .page-section .services article:last-child{grid-column:auto}
+ .hero-trust{margin-top:24px}.hero-paths{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.page-section .services article{transition:none}.button:hover{transform:none}}
